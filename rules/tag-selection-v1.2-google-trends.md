@@ -1,6 +1,6 @@
 # Vanton Neckwear Etsy Tag Selection — V1.2 (2026-12-04)
 
-Extends rules/tag-selection-v1.1.md; retains product-truth, relevance, IP, eligibility and evidence safeguards. Apply this supplement to future listings.
+Extends rules/tag-selection-v1.1.md; retains product-truth, relevance, IP, eligibility and evidence safeguards. Apply this supplement to future listings as the keyword-specific component of [Listing Production V2.0](listing-production-v2.0.md). V2.0 is the active listing standard; this document remains the active keyword selection supplement.
 
 ## Evidence priority
 Product truth and buyer intent are mandatory gates. Among equally relevant candidates, prioritize validated shop performance (orders/profit and qualified traffic), observed Etsy search terms, eRank market evidence, then Google Trends and market observation. GitHub is the evidence repository, not an independent demand measurement. Never equate Google interest or Etsy search volume with purchases.
@@ -14,7 +14,7 @@ Product truth and buyer intent are mandatory gates. Among equally relevant candi
 - Record actual query date, comparison terms, search type, geography, period, source URL, observed trend, and limitations. Mark TREND as a supplemental evidence type; if unable to retrieve chart or data, mark UNAVAILABLE, never invent values or claim checked.
 
 ## Portfolio selection
-Build candidate pool from product facts, observed Etsy terms, validated terms, eRank and verified trend evidence. Balance core product, material/color/pattern, occasion, recipient/gift and precise long-tail intents. Use 13 distinct tags, each <=20 characters including spaces; readable title <140 characters, no redundant stuffing. Allocate seasonal tags only when product and timing fit. Prefer evergreen relevance over weak seasonal popularity. Explain selected candidates and source categories, separating INFERRED from MARKET, OBSERVED, TREND and VALIDATED. No fixed numeric weights without evidence; judge the set jointly for buyer intent coverage and duplication.
+Build candidate pool from product facts, observed Etsy terms, validated terms, eRank and verified trend evidence. Balance core product, material/color/pattern, occasion, recipient/gift and precise long-tail intents. Use 13 distinct tags, each <=20 characters including spaces; readable title <140 characters, no redundant stuffing. Allocate seasonal tags only when product and timing fit. Prefer evergreen relevance over weak seasonal popularity. Explain selected candidates and source categories, separating INFERRED from MARKET, OBSERVED, TREND and VALIDATED. No fixed numeric weights without evidence; judge the set jointly for buyer intent coverage and duplication. Front-load the best-supported relevant tags for review convenience only; tag order is not a verified ranking factor. Never treat tags on a historically sold listing as keyword-to-order attribution. Explicitly mark UNAVAILABLE sources.
 
 ## Feedback
 Record listing drafts and later measured results in listing-history/. Promote to VALIDATED only after meaningful Etsy shop performance evidence; Google Trends alone cannot validate. Optimize based on impressions, visits, orders, ad spend and profit where available. Do not promise ranking or sales. Preserve prior evidence and never silently overwrite raw data.

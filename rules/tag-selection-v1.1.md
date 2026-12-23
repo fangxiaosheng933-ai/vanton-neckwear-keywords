@@ -1,5 +1,7 @@
 # Vanton Neckwear Etsy Tag Selection Rules — V1.1
 
+Status: foundational keyword rules. Use [Listing Production V2.0](listing-production-v2.0.md) for all new listings and [V1.2](tag-selection-v1.2-google-trends.md) for current keyword evidence priority and Google Trends. V1.1's buyer-need, product-truth and relevance safeguards remain in force.
+
 ## Highest Principle
 
 The model may move beyond the current market, but it must not move beyond real people and real buyer needs.
@@ -34,7 +36,9 @@ For sets, bow ties, pocket squares, tie clips, or other accessories, replace the
 
 Use this mental priority order:
 
-`RELEVANCE > OBSERVED SHOP EVIDENCE > VALIDATED PERFORMANCE > BUYER INTENT > MARKET CTR/SEARCH > COMPETITION ADVANTAGE`
+`PRODUCT TRUTH + BUYER RELEVANCE → VALIDATED PERFORMANCE → OBSERVED SHOP EVIDENCE → MARKET CTR/SEARCH → SUPPLEMENTAL TREND / COMPETITION EVIDENCE`
+
+This clarifies the priority for equally relevant terms in line with section D and V1.2. A search observation does not itself validate a purchase.
 
 A keyword with high volume but weak relevance loses to a precise term with lower volume.
 

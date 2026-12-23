@@ -22,6 +22,12 @@ Observed terms are evidence, not automatic tags. Search volume is need evidence,
 - `validated-keywords/` — keywords promoted after repeated performance validation.
 - `listing-history/` — future listing-level keyword/test history.
 
+## Active Listing Standard — V2.0 (2026-12-23)
+
+All new Vanton Neckwear Etsy listings follow [Listing Production V2.0](rules/listing-production-v2.0.md). V2.0 integrates buyer need, brand collections, product naming/SKU, premium US-English conversion copy, accurate specifications, visual strategy and post-publication learning within the existing workflow. For keyword strategy, retain [V1.1](rules/tag-selection-v1.1.md) and apply its active [V1.2 Google Trends supplement](rules/tag-selection-v1.2-google-trends.md).
+
+This is a public repository: keep private order, customer, payment, cost and confidential performance data outside it; only archive public-safe evidence and test summaries.
+
 ## Default Tag Selection Flow
 
 `PRODUCT TRUTH -> BUYER NEED -> OBSERVED SEARCH TERMS -> MARKET DATA -> SHARED INTENT -> 13 TAGS -> PUBLISH -> OBSERVE -> VALIDATE`
