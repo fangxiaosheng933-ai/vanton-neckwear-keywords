@@ -24,13 +24,15 @@ Observed terms are evidence, not automatic tags. Search volume is need evidence,
 
 ## Active Listing Standard — V2.0 (2026-12-23)
 
-All new Vanton Neckwear Etsy listings follow [Listing Production V2.0](rules/listing-production-v2.0.md). V2.0 integrates buyer need, brand collections, product naming/SKU, premium US-English conversion copy, accurate specifications, visual strategy and post-publication learning within the existing workflow. For keyword strategy, retain [V1.1](rules/tag-selection-v1.1.md) and apply its active [V1.2 Google Trends supplement](rules/tag-selection-v1.2-google-trends.md).
+All new Vanton Neckwear Etsy listings follow [Listing Production V2.0](rules/listing-production-v2.0.md). V2.0 integrates buyer need, brand collections, product naming/SKU, premium US-English conversion copy, accurate specifications, visual strategy and post-publication learning within the existing workflow. For keyword strategy, retain [V1.1](rules/tag-selection-v1.1.md) and [V1.2 Google Trends supplement](rules/tag-selection-v1.2-google-trends.md), with the seller-confirmed [V2.1 live eRank workflow](rules/tag-selection-v2.1-live-erank.md) as the current operational keyword standard (2026-12-28).
 
 This is a public repository: keep private order, customer, payment, cost and confidential performance data outside it; only archive public-safe evidence and test summaries.
 
 ## Default Tag Selection Flow
 
-`PRODUCT TRUTH -> BUYER NEED -> OBSERVED SEARCH TERMS -> MARKET DATA -> SHARED INTENT -> 13 TAGS -> PUBLISH -> OBSERVE -> VALIDATE`
+`PRODUCT TRUTH + BUYER NEED -> GITHUB EVIDENCE -> PRODUCT-SPECIFIC CANDIDATES -> LIVE ERANK BULK QUERY -> METRIC COMPARISON -> GOOGLE TRENDS + SHOP EVIDENCE -> 13 TAGS -> GITHUB TEST RECORD -> PUBLISH -> OBSERVE -> VALIDATE`
+
+The default is one live eRank batch of up to 20 relevant candidates per new listing, within available quota. Record actual successful query results or an explicit UNAVAILABLE status, not assumed metrics.
 
 No keyword may override product truth. Irrelevant, trademark-risk, unsupported material/style/size, or wrong-product-type terms are excluded even if they generated traffic.
 

@@ -1,6 +1,6 @@
 # Vanton Neckwear Etsy Tag Selection — V1.2 (2026-12-04)
 
-Extends rules/tag-selection-v1.1.md; retains product-truth, relevance, IP, eligibility and evidence safeguards. Apply this supplement to future listings as the keyword-specific component of [Listing Production V2.0](listing-production-v2.0.md). V2.0 is the active listing standard; this document remains the active keyword selection supplement.
+Extends rules/tag-selection-v1.1.md; retains product-truth, relevance, IP, eligibility and evidence safeguards. Apply this supplement to future listings as the keyword-specific component of [Listing Production V2.0](listing-production-v2.0.md). V2.0 is the active listing standard. This document remains the Google Trends and evidence-handling supplement; apply it through the seller-confirmed [V2.1 live eRank keyword workflow](tag-selection-v2.1-live-erank.md) from 2026-12-28.
 
 ## Evidence priority
 Product truth and buyer intent are mandatory gates. Among equally relevant candidates, prioritize validated shop performance (orders/profit and qualified traffic), observed Etsy search terms, eRank market evidence, then Google Trends and market observation. GitHub is the evidence repository, not an independent demand measurement. Never equate Google interest or Etsy search volume with purchases.

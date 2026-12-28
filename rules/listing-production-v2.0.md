@@ -58,12 +58,12 @@ Avoid repetitive keyword strings, generic gift lists, unnecessary brand names, u
 
 ### 07 — Exactly 13 tags
 
-Apply [V1.1](tag-selection-v1.1.md) and the active [V1.2 Google Trends supplement](tag-selection-v1.2-google-trends.md).
+Apply [V1.1](tag-selection-v1.1.md) and [V1.2 Google Trends](tag-selection-v1.2-google-trends.md) through the seller-confirmed [V2.1 live eRank selection workflow](tag-selection-v2.1-live-erank.md), active 2026-12-28. This requires a product-specific candidate pool and a live bulk search by default for each new listing when access/quota permit, followed by evidence comparison and a GitHub selection record.
 
-- Use exactly 13 distinct English tags, each no more than 20 characters **including spaces**. Count every tag before delivery. Provide a comma-separated copy-ready line and, if useful, a separate concise evidence annotation.
+- Use exactly 13 distinct English tags, each no more than 20 characters **including spaces**. Count every tag before delivery. Provide a comma-separated copy-ready line and a separate concise evidence annotation/table per V2.1.
 - Build an intent-balanced set: core product, accurate color/material/pattern, realistic occasion, relevant gift recipient, and specific long-tail buyer language. For sets/accessories use that exact product type; avoid redundant synonyms and unrelated high-volume phrases.
 - Use the repository's observed Etsy search terms, validated keywords, market data (including eRank), and relevant listing test history. Exclude the known invalid lamp file `7月28日灯(1).xlsx` from the neckwear evidence pool.
-- Prefer relevant validated shop evidence, then directly observed Etsy search language, then reliable market evidence. Consult Etsy Marketplace Insights, eRank and US Google Trends when accessible and justified by the test; apply V1.2's normalized-trend protocol. If data is unavailable, record UNAVAILABLE and use transparent inferred candidates instead of invented search, click, competition or trend values.
+- Prefer relevant validated shop evidence, then directly observed Etsy search language, then reliable market evidence. Consult live eRank by default under V2.1, and Etsy Marketplace Insights and US Google Trends when accessible and justified by the test; apply V1.2's normalized-trend protocol. If data is unavailable, record UNAVAILABLE and use transparent inferred candidates instead of invented search, click, competition or trend values.
 - Keep the strongest relevant phrases at the front for review convenience. Tag order itself is not a proven ranking boost. A repeated phrase in datasets may warrant investigation but is not automatically a high-weight or validated tag.
 - Match title, tags, category, attributes, photos and description to a shared buyer intent without forcing exact keyword repetition. Assign the most specific truthful Etsy category and relevant attributes actually supported by the product.
 
