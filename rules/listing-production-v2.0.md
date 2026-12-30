@@ -79,7 +79,7 @@ Include relevant search phrases organically. Use **Vanton Neckwear** as the shop
 
 Give a clear product facts section: colors, verified material and pattern/construction, length and maximum width in inches and cm (when known), tie style/closure, exact contents per selectable option, gift box status, personalization (only if supported), care and actual processing time if known. Use US-friendly units first; keep conversions accurate. Option labels should fit the applicable Etsy field, with the shop target of no more than 20 characters. Use the seller's confirmed care instructions or material-appropriate general care without unsupported promises.
 
-Distinguish product photos showing styling props from items actually included. State any reasonable color variation due to lighting/screens if useful. Identify unconfirmed facts as seller checks outside the copy-ready listing, rather than fabricated specifications or misleading stock/shipping/return guarantees.
+Distinguish product photos showing styling props from items actually included. For every full listing, include an explicit buyer-facing “What you'll receive” (or equivalent) line with quantity and actual included items; explicitly identify relevant pictured or likely-confused accessories that are not included (e.g. pocket square, cufflinks, tie clip, shirt, suit for a single necktie), without inventing exclusions for an unknown package. State any reasonable color variation due to lighting/screens if useful. Identify unconfirmed facts as seller checks outside the copy-ready listing, rather than fabricated specifications or misleading stock/shipping/return guarantees.
 
 ### 10 — Visual conversion plan
 
@@ -106,7 +106,7 @@ Before returning or publishing a listing, verify:
 - no invented metrics, creator stories, fake reviews, shipping claims or resale eligibility claims;
 - collection, proposed SKU, commercial role, test decision and evidence status documented separately.
 
-For a normal new-listing request, deliver: collection + product name + proposed SKU; Title; 13 Tags; complete English Description (including known specifications/options/care); category/attributes; prioritized visual guidance; concise internal opportunity/evidence and test notes. If the user explicitly requests only a title, tags or another subset, deliver that subset while keeping the same underlying rules. Never publish, change live listings or activate paid ads unless specifically authorized.
+For a normal new-listing request, deliver: collection + product name + proposed SKU; copy-ready Title; exactly 13 copy-ready Tags; complete English Description (including known specifications/options/care and explicit included/excluded contents); a separate complete Etsy category/attributes module with suggested values verified against product truth and available seller fields; variations (or expressly no variations); prioritized visual guidance; concise internal opportunity/evidence and test notes. Never omit the Title, 13 Tags, Attributes, or package-content clarification from a full output. If the user explicitly requests only a title, tags or another subset, deliver that subset while keeping the same underlying rules. Never publish, change live listings or activate paid ads unless specifically authorized.
 
 ## 3. Evidence and learning (after publication)
 
