@@ -67,3 +67,56 @@ Thank you for visiting Vanton Neckwear. If you're matching a suit or planning a 
 
 ## Visual and next test
 Use real authorized product photography: dark suit worn hero, full tie, macro showing directional lines, natural light color comparison, black/charcoal suit pairing, accurate size diagram, back and lining, light gray suit, actual packaging and contents. Confirm margin after landed cost, packaging, shipping, platform fees, ads and refund allocation. Observe meaningful 7/14/30-day windows, compare impressions, visits/clicks, orders, contribution profit/refunds and ad/organic attribution. No guaranteed ranking, traffic, sales or profit. Not published.
+
+## Conversion copy revision — 2026-12-30
+Seller requested title, exactly 13 tags, explicit attribute module and accessory exclusions in every full output. Retain existing title and selected tags; reuse same dated live evidence; no duplicate query. No additional accessories in this listing, as seller requested. Gift-box status remains unconfirmed. This revised draft supersedes the preceding buyer-facing description if eligibility and availability are confirmed.
+
+GRAPHITE MOSAIC | ATELIER COLLECTION
+
+A better-dressed version of yourself. Without changing who you are.
+
+You already have the suit. Maybe it’s the one you wear to important meetings, evening weddings, or dinners that deserve a little effort. You don't need a loud color to make it feel special again. Sometimes, the right finishing touch changes everything.
+
+Graphite Mosaic is a black and silver geometric silk tie with interlocking rectangular motifs in shades of graphite gray, black, and silver. Fine woven lines run in alternating directions, giving the pattern a dimensional appearance as the light changes.
+
+The aesthetic brings to mind modern architecture: structured lines, thoughtful symmetry, and a balance of light and shadow. Familiar enough to wear often, distinctive enough to make a simple suit feel considered.
+
+WHY IT BELONGS IN YOUR WARDROBE
+
+• A striking geometric pattern without a loud color palette.
+• A 100% mulberry silk outer fabric with woven detail and natural sheen.
+• A classic 3.35-inch width that pairs well with traditional suit proportions.
+• Versatile enough to go from an important meeting to an evening celebration.
+
+THE DETAILS
+
+• Outer fabric: 100% mulberry silk
+• Lining: Polyester
+• Color: Black, graphite gray, and silver tones
+• Pattern: Interlocking, checkered geometric design
+• Construction: Yarn-dyed woven fabric
+• Style: Traditional self-tie necktie
+• Length: Approx. 59.1 in (150 cm)
+• Width: Approx. 3.35 in (8.5 cm) at the widest point
+
+WHAT YOU'LL RECEIVE
+
+One necktie only. Pocket squares, cufflinks, tie clips, shirts, suits, and other styling accessories are not included.
+
+THREE WAYS TO WEAR IT
+
+• Black suit + white shirt: a clean, confident look for a wedding reception or formal dinner.
+• Charcoal suit + white shirt: a polished, tonal look for an important work event.
+• Light gray suit + white shirt: a softer contrast that lets the woven pattern stand out.
+
+A GIFT THAT SAYS YOU KNOW HIS STYLE
+
+If you're shopping for someone who already owns the usual navy and black ties, here's a way to give him something genuinely different while staying true to his taste.
+
+It's a thoughtful choice for a husband, partner, or dad who appreciates dressing well, whether you're celebrating his birthday, an anniversary, a promotion, or simply showing him that you've noticed the little things.
+
+CARE
+
+Professional dry cleaning is recommended. Avoid soaking, rubbing, and direct high heat. Store loosely rolled or hanging in a cool, dry place. The silver-gray tones may look slightly different depending on lighting and screen settings.
+
+Thank you for visiting Vanton Neckwear. If you need help matching the tie to a suit or planning a special-occasion outfit, feel free to send us a message.
